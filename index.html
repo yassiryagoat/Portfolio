@@ -30,9 +30,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hd nav{display:flex;gap:28px}
 .hd a{text-decoration:none}
 .hd a:hover{text-decoration:underline;text-underline-offset:5px}
-section{padding:120px 28px 0;scroll-margin-top:20px}
+section{padding:96px 28px 0;scroll-margin-top:20px}
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:96px 28px 28px}
-h1{font-size:clamp(4rem,16vw,17rem);margin:0;white-space:nowrap}
+h1{font-size:clamp(3rem,9vw,8.5rem);margin:0;white-space:nowrap}
 .hb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:40px;align-items:end;margin-top:36px}
 .hb p{margin:0}
 .ld{max-width:30em;color:var(--mu);font-size:1.05rem;margin:14px 0 22px!important}
@@ -52,24 +52,24 @@ h1{font-size:clamp(4rem,16vw,17rem);margin:0;white-space:nowrap}
 .cm button:hover{color:#fff}
 .mq{border-block:1px solid var(--ln);overflow:hidden;white-space:nowrap;padding:16px 0}
 .mq div{display:inline-block;animation:mq 40s linear infinite}
-.mq span{font-size:1.7rem;margin:0 26px}
+.mq span{font-size:1.15rem;margin:0 22px}
 .mq span:nth-child(odd){color:var(--mu)}
 @keyframes mq{to{transform:translateX(-50%)}}
-.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
-h2{font-size:clamp(3.4rem,11vw,9rem);margin:0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+h2{font-size:clamp(2.2rem,5vw,3.8rem);margin:0}
 .f{display:flex;gap:22px;flex-wrap:wrap}
 .f button{background:none;border:0;padding:0 0 3px;color:var(--mu);border-bottom:1px solid transparent}
 .f button:hover{color:#fff}
 .f button[aria-pressed=true]{color:#fff;border-color:#fff}
 .r{border-top:1px solid var(--ln)}
 .r:last-child{border-bottom:1px solid var(--ln)}
-.r>summary,div.r{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,.55fr) 30px;align-items:center;gap:20px;padding:20px 14px;list-style:none;cursor:pointer;transition:background .15s,color .15s}
+.r>summary,div.r{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,.55fr) 30px;align-items:center;gap:20px;padding:16px 14px;list-style:none;cursor:pointer;transition:background .15s,color .15s}
 div.r{cursor:default}
 .r>summary::-webkit-details-marker{display:none}
 .r>summary:after{content:"+";justify-self:end;font-size:1.8rem;font-weight:300;line-height:1;transition:transform .2s}
 .r[open]>summary:after{transform:rotate(45deg)}
 .r>summary:hover,div.r:hover,.r[open]>summary{background:#fff;color:#000}
-.r h3{font-size:clamp(1.8rem,4vw,3.4rem);margin:0}
+.r h3{font-size:clamp(1.2rem,2.2vw,1.75rem);line-height:1;margin:0}
 .dt{font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.04em}
 .tg{text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;font-weight:600;opacity:.65}
 .d{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,.55fr);gap:20px;padding:26px 14px 40px;color:#c9c9c9}
@@ -81,10 +81,10 @@ div.r{cursor:default}
 .sr{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:22px 14px;border-top:1px solid var(--ln)}
 .sr:last-child{border-bottom:1px solid var(--ln)}
 .sr h3{font:600 .8rem "Archivo",sans-serif;letter-spacing:.08em;color:var(--mu);line-height:1.6;margin:6px 0 0}
-.sr p{margin:0;font-stretch:62%;font-weight:700;text-transform:uppercase;font-size:clamp(1.4rem,3vw,2.3rem);line-height:1.1}
+.sr p{margin:0;font-stretch:62%;font-weight:700;text-transform:uppercase;font-size:clamp(1.05rem,1.8vw,1.4rem);line-height:1.2}
 .sub{font:600 .8rem "Archivo",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin:60px 0 14px}
-footer{padding:120px 28px 28px}
-.big a{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--ln);padding:18px 14px;text-decoration:none;font-size:clamp(2.6rem,8vw,7rem);transition:background .15s,color .15s}
+footer{padding:96px 28px 28px}
+.big a{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--ln);padding:18px 14px;text-decoration:none;font-size:clamp(1.6rem,3.6vw,2.8rem);transition:background .15s,color .15s}
 .big a:last-child{border-bottom:1px solid var(--ln)}
 .big a small{font:500 .85rem "Archivo",sans-serif;letter-spacing:.04em;text-transform:none;opacity:.7;text-align:right}
 .big a:hover{background:#fff;color:#000}
@@ -92,7 +92,7 @@ footer{padding:120px 28px 28px}
 .ft a{text-decoration:none}
 .ft a:hover{color:#fff}
 @media(max-width:900px){.hb{grid-template-columns:1fr}.r>summary,div.r{grid-template-columns:110px minmax(0,1fr) 30px}.r .tg{display:none}.d,.sr{grid-template-columns:1fr}.d>:first-child{grid-column:1}.sr h3{margin:0}}
-@media(max-width:700px){h1{white-space:normal;font-size:27vw}h1 span{display:block}.hd{padding:16px 18px}.hd nav{gap:16px}section,footer,.hero{padding-left:18px;padding-right:18px}section{padding-top:84px}.r>summary,div.r{grid-template-columns:1fr 30px;gap:6px 12px}.dt{grid-column:1/-1}.big a small{display:none}}
+@media(max-width:700px){h1{white-space:normal;font-size:18vw}h1 span{display:block}.hd{padding:16px 18px}.hd nav{gap:16px}section,footer,.hero{padding-left:18px;padding-right:18px}section{padding-top:84px}.r>summary,div.r{grid-template-columns:1fr 30px;gap:6px 12px}.dt{grid-column:1/-1}.big a small{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mq div{animation:none}}
 </style>
 </head>
@@ -136,7 +136,7 @@ footer{padding:120px 28px 28px}
 </main>
 
 <footer id="contact"><div class="sh"><h2>Contact</h2></div>
-<div class="big"><a href="mailto:yagoutyassir@gmail.com">Email<small>yagoutyassir@gmail.com</small></a><a href="https://www.linkedin.com/in/yassir-yagout">LinkedIn<small>yassir-yagout</small></a><a href="https://github.com/yassiryagoat">GitHub<small>yassiryagoat</small></a><a href="https://medium.com/@v15nu">Medium<small>Write-ups</small></a><a href="CV_YAGOUT_YASSIR.pdf">Download CV<small>PDF</small></a></div>
+<div class="big"><a href="mailto:yagoutyassir@gmail.com">Email<small>yagoutyassir@gmail.com</small></a><a href="https://www.linkedin.com/in/yassir-yagout">LinkedIn<small>yassir-yagout</small></a><a href="https://github.com/yassiryagoat">GitHub<small>yassiryagoat</small></a><a href="https://medium.com/@vi5nu">Medium<small>Write-ups</small></a><a href="CV_YAGOUT_YASSIR.pdf">Download CV<small>PDF</small></a></div>
 <div class="ft u"><span>© 2026 Yassir Yagout, Rabat, Morocco</span><a href="#main">Back to top</a></div>
 </footer>
 
